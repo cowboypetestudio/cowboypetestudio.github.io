@@ -64,12 +64,12 @@
     "image": "images/7.jpg"
   },
   {
-    "name": "Ezra Shirt",
-    "brand": "Katin",
+    "name": "Skate Era Shoe",
+    "brand": "Vans",
     "price": "$75",
-    "spec": "Black · Size: L",
-    "url": "https://katinusa.com/products/ezra-shirt?variant=43112139718790&utm_source=google&utm_medium=paid&utm_campaign=17382839259&utm_content=137649786895&utm_term=&gadid=601590649391&gad_source=1&gad_campaignid=17382839259&gbraid=0AAAAADST0vhwGypTom0h2PdVZM26OsNc3&gclid=CjwKCAjw5NvPBhAoEiwA_2egfgQ88J7d8x9B-DdVkLU7js2NqXVBDLKk7MauG4168ZWOi86h07jvFxoCvy0QAvD_BwE",
-    "image": "images/8.jpg"
+    "spec": "Brown · Size: 9",
+    "url": "https://www.vans.com/en-us/p/shoes/icons/era-5320/skate-era-wafflecup-VN000EF0YS8",
+    "image": "images/42.jpg"
   },
   {
     "name": "Mt. Fuji Print",
@@ -88,12 +88,12 @@
     "image": "images/9.jpg"
   },
   {
-    "name": "Essential Tee",
-    "brand": "Rhythm",
-    "price": "$40",
-    "spec": "Blue · Size: L",
-    "url": "https://rhythmlivin.com/collections/mens-t-shirts/products/essential-heavyweight-ss-t-shirt-slate-smu26",
-    "image": "images/10.jpg"
+    "name": "Janoski OG+",
+    "brand": "Nike",
+    "price": "$75",
+    "spec": "Brown · Size: 9",
+    "url": "https://www.nike.com/t/sb-zoom-janoski-og-skate-shoes-L5n84l/FD6757-200?nikemt=true&cp=90773988722_search_--g-23812774288-191295265370--c-1015877255-00198730313191&dplnk=member&gclsrc=aw.ds&gad_source=1&gad_campaignid=23812774288&gbraid=0AAAAADy86kM5yvzyK00yp2mYs1GQe5XH4&gclid=CjwKCAjwrNrQBhBjEiwAoR4VO0Bd-Fj72XGA9ptjdtk9WxQOKTjd1eGHhxYJvaAjWy6s6PlQ7mKKFRoCFG8QAvD_BwE",
+    "image": "images/43.jpg"
   },
   {
     "name": "Wallabee",
@@ -248,12 +248,12 @@
     "image": "images/25.jpg"
   },
   {
-    "name": "Cheetos Requeijão",
-    "brand": "Seabra",
-    "price": "$6",
-    "spec": "160g",
-    "url": "https://seabrafoods.com/?utm_source=organicjLj69f83f6b32757b4c94a64257&utm_campaign=&utm_medium=&utm_content=&utm_term=",
-    "image": "images/26.jpg"
+    "name": "Sticker Pack",
+    "brand": "TCSS",
+    "price": "$10",
+    "spec": "One Pack",
+    "url": "https://www.thecriticalslidesociety.com/products/sticker-pack-modern-echo?variant=47104410779817",
+    "image": "images/44.jpg"
   },
   {
     "name": "Embers Print",
