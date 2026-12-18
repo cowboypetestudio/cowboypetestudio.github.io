@@ -16,12 +16,12 @@
     "image": "images/1.jpg"
   },
   {
-    "name": "Driver Headcover",
-    "brand": "Taylor Made",
-    "price": "$50",
-    "spec": "Color: Grey",
-    "url": "https://www.taylormadegolf.com/Barrel-Driver-Headcover/V9735001.html?lang=en_US&gad_source=1",
-    "image": "images/2.jpg"
+    "name": "Sk8-Hi GORE-TEX Shoe",
+    "brand": "Vans",
+    "price": "$180",
+    "spec": "Dark Green · Size: 9",
+    "url": "https://www.vans.com/en-us/p/shoes/icons/sk8-hi-5325/sk8-hi-gore-tex-insulated-shoe-VN000DARF87",
+    "image": "images/XXXXXXXXXX.jpg"
   },
   {
     "name": "Waffle House Vistas",
@@ -48,12 +48,28 @@
     "image": "images/4.jpg"
   },
   {
-    "name": "Golf Shoes",
-    "brand": "Reebok",
-    "price": "$100",
-    "spec": "Chalk/Navy · Size: 9",
-    "url": "https://www.reebok.com/collections/golf-shoes/products/reebok-club-c-golf-shoes-chalk-vintage-chalk-vector-navy-139367",
-    "image": "images/5.jpg"
+    "name": "Polartec Beanie",
+    "brand": "Online Ceramics",
+    "price": "$50",
+    "spec": "Color: Navy",
+    "url": "https://www.online-ceramics.com/collections/shop-all/products/navy-fleece-beanie",
+    "image": "images/XXXXXXXXXX.jpg"
+  },
+  {
+    "name": "Polartec Beanie",
+    "brand": "Online Ceramics",
+    "price": "$50",
+    "spec": "Color: Navy",
+    "url": "https://www.online-ceramics.com/collections/shop-all/products/navy-fleece-beanie",
+    "image": "images/XXXXXXXXXX.jpg"
+  },
+  {
+    "name": "Polartec Beanie",
+    "brand": "Online Ceramics",
+    "price": "$50",
+    "spec": "Color: Navy",
+    "url": "https://www.online-ceramics.com/collections/shop-all/products/navy-fleece-beanie",
+    "image": "images/XXXXXXXXXX.jpg"
   },
   {
     "name": "Samba OG Shoes",
@@ -248,12 +264,12 @@
     "image": "images/31.jpg"
   },
   {
-    "name": "Sherpa Headcover",
-    "brand": "Apres Golf",
-    "price": "$88",
-    "spec": "Navy w/ Navy Trim · Fairway Wood",
-    "url": "https://apresgolf.com/products/nike-vintage-patch-sherpa-fleece-headcover?variant=45030896206064",
-    "image": "images/25.jpg"
+    "name": "Needlepoint Keychain",
+    "brand": "A24",
+    "price": "$32",
+    "spec": "Color: Black",
+    "url": "https://shop.a24films.com/products/black-needlepoint-keychain",
+    "image": "images/XXXXXXXX.jpg"
   },
   {
     "name": "Sticker Pack",
@@ -316,7 +332,7 @@
     "brand": "A24 X Brain Dead",
     "price": "$29",
     "spec": "One Size",
-    "url": "https://www.vinyldepth.com/product/brain-dead-x-a24-hat/",
+    "url": "https://shop.a24films.com/products/brain-dead-x-a24-hat",
     "image": "images/40.jpg"
   },
   {
